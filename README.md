@@ -35,6 +35,8 @@ This repository is a professional starting point for projects developed with hum
 
 Git write operations and remote actions require explicit authorization when an AI agent is performing them. See `docs/WORKFLOW.md` for beginner-friendly guidance.
 
+See the [Codex implementation and Claude Code independent-review workflow](docs/CODEX_CLAUDE_WORKFLOW.md) for the standard two-tool process.
+
 ## Shared AI instructions
 
 `AGENTS.md` is the canonical instruction file for contributors and compatible AI agents, including Codex. `CLAUDE.md` points Claude Code to that same file, keeping both tools aligned without duplicating rules.
